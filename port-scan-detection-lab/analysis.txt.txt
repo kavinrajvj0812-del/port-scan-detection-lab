@@ -1,0 +1,22 @@
+Port Scan Detection Lab
+
+Objective:
+To observe and analyze port scanning behavior using Nmap and Wireshark.
+
+Tools Used:
+- Nmap
+- Wireshark
+- Windows OS
+
+Activity Performed:
+Performed Nmap scans against the safe practice target scanme.nmap.org while capturing packets using Wireshark.
+
+Observations:
+Observed multiple TCP SYN packets targeting different destination ports rapidly from a single source IP.
+
+Analysis:
+The traffic pattern indicates reconnaissance activity commonly associated with port scanning behavior.
+
+Detection Logic:
+If a single source IP sends TCP SYN packets to multiple ports within a short period of time, flag as possible port scanning activity.
+
